@@ -41,7 +41,6 @@ class UniqueRajak:
 
 ### 🔭 Currently working on
 
-- 🏔️ **Classifying Earthquake-Triggered Landslide Susceptibility**
 - ❄️ Getting more out of Snowflake and SQL
 - 🤖 Automating workflows with AI
 
